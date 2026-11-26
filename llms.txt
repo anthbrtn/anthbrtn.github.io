@@ -23,10 +23,10 @@ Anthony Burton (also published as Anthony Glyn Burton). Postdoctoral researcher 
 - Email: ab [at] anthbrtn [dot] com
 
 ## Site Navigation
-- /about — Biography and research focus
-- /publications — Refereed publications, books, reports
-- /presentations — Talks and presentations
-- /cv — Curriculum vitae
-- /contact — Contact information
-- /fear-of-mimesis — The dissertation
-- /dissertation — Full dissertation text, per chapter
+- /about/ — Biography and research focus
+- /publications/ — Refereed publications, books, reports
+- /presentations/ — Talks and presentations
+- /cv/ — Curriculum vitae
+- /contact/ — Contact information
+- /fear-of-mimesis/ — The dissertation
+- /dissertation/ — Full dissertation text, per chapter
