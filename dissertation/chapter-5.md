@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 5. René Girard's neoliberal politics of envy — Fear of mimesis
 description: "Chapter 5. René Girard's neoliberal politics of envy. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-5
+permalink: /dissertation/chapter-5/
+redirect_from:
+  - /dissertation/chapter-5.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 5. René Girard's neoliberal politics of envy</h1>
 
@@ -192,4 +194,4 @@ permalink: /dissertation/chapter-5
 <li id="fn31"><p>This supports some self-positioning of radical centrism against the extremes of the left and the right, where each side in the binary (the distribution is basically a binary at this point) demonizes the other side in some sort of ideological distortion. JFK is an example: he stopped being a rich insider "when he found himself an outsider to whatever plot or conspiracy it was that led to his assassination."</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

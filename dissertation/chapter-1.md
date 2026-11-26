@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 1. Introduction — Fear of mimesis
 description: "Chapter 1. Introduction. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-1
+permalink: /dissertation/chapter-1/
+redirect_from:
+  - /dissertation/chapter-1.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 1. Introduction</h1>
 
@@ -99,4 +101,4 @@ permalink: /dissertation/chapter-1
 <li id="fn11"><p>A term of art in Lacanian psychoanalysis, <em>jouissance</em> roughly translates into "enjoyment" in English but has no direct analogue. <em>Jouissance</em> in French connotes the French verb <em>jouir</em>, which directly translates to "come" and means to orgasm. <em>Jouissance</em> is a form of surplus pleasure that emerges from moments that give pleasure without drawing a person in to the symbolic order (Oxford English Dictionary 2023).</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

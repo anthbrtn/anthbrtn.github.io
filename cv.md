@@ -2,7 +2,9 @@
 layout: default
 title: Curriculum Vitae
 description: "Curriculum vitae of Anthony Burton, including education, positions, publications, and service."
-permalink: cv
+permalink: /cv/
+redirect_from:
+  - /cv.html
 ---
 
 <div class="border-2 border-black w-full overflow-hidden mt-8">

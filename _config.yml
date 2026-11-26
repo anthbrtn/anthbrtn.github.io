@@ -21,17 +21,17 @@ show-nav-menu: true
 
 nav-menu:
 - text: About
-  permalink: about
+  permalink: about/
 - text: Presentations
-  permalink: presentations
+  permalink: presentations/
 - text: Publications
-  permalink: publications
+  permalink: publications/
 - text: Curriculum Vitae
-  permalink: cv
+  permalink: cv/
 - text: Algorithmic Authenticity
   permalink: "https://meson.press/books/algorithmic-authenticity/"
 - text: Contact
-  permalink: contact
+  permalink: contact/
 
 # social media links (sidebar buttons) - use false to turn off any
 twitterlink: https://twitter.com/anthbrtn
@@ -66,5 +66,6 @@ defaults:
 # jekyll plugins - no need to change
 plugins:
     - jekyll-seo-tag
+    - jekyll-redirect-from
 
 disable_disk_cache: true

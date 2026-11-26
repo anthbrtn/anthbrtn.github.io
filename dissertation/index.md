@@ -2,21 +2,23 @@
 layout: default
 title: Fear of mimesis — full dissertation text
 description: "Fear of mimesis: Technofascism and intelligence in Silicon Valley — the dissertation full text, per chapter."
-permalink: /dissertation
+permalink: /dissertation/
+redirect_from:
+  - /dissertation.html
 ---
 
 **Fear of mimesis: Technofascism and intelligence in Silicon Valley**. School of Communication, Faculty of Communication, Art and Technology, Simon Fraser University, 2025. SFU Summit: [summit.sfu.ca/item/39969](https://summit.sfu.ca/item/39969).
 
 ## Contents
 
-- [Chapter 1. Introduction](/dissertation/chapter-1)
-- [Chapter 2. Dr. Jordan Peterson and the autogenetic sovereign](/dissertation/chapter-2)
-- [Chapter 3. Experts, intellectuals, and a dark web of sovereigns](/dissertation/chapter-3)
-- [Chapter 4. First principles, mimesis, and Silicon Valley ideology](/dissertation/chapter-4)
-- [Chapter 5. René Girard's neoliberal politics of envy](/dissertation/chapter-5)
-- [Chapter 6. Excursus: Praxeological theory](/dissertation/chapter-6)
-- [Chapter 7. Epilogue](/dissertation/chapter-7)
-- [References](/dissertation/references)
+- [Chapter 1. Introduction](/dissertation/chapter-1/)
+- [Chapter 2. Dr. Jordan Peterson and the autogenetic sovereign](/dissertation/chapter-2/)
+- [Chapter 3. Experts, intellectuals, and a dark web of sovereigns](/dissertation/chapter-3/)
+- [Chapter 4. First principles, mimesis, and Silicon Valley ideology](/dissertation/chapter-4/)
+- [Chapter 5. René Girard's neoliberal politics of envy](/dissertation/chapter-5/)
+- [Chapter 6. Excursus: Praxeological theory](/dissertation/chapter-6/)
+- [Chapter 7. Epilogue](/dissertation/chapter-7/)
+- [References](/dissertation/references/)
 
 ## Abstract
 
@@ -41,7 +43,7 @@ BibTeX:
     }
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Fear of mimesis: Technofascism and intelligence in Silicon Valley","sameAs":"https://summit.sfu.ca/item/39969","description":"PhD dissertation on the antidemocratic thought emergent in the intersection of Silicon Valley technolibertarianism and alt-right politics in the early 21st century.","author":{"@type":"Person","name":"Anthony Burton","url":"https://anthbrtn.com/"},"datePublished":"2025","publisher":{"@type":"Organization","name":"Simon Fraser University"},"keywords":["technofascism","critical theory","critical algorithm studies","media studies","alt-right","cyberlibertarianism"],"url":"https://anthbrtn.com/dissertation","isPartOf":{"@type":"WebSite","name":"Anthony Burton","url":"https://anthbrtn.com/"}}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Fear of mimesis: Technofascism and intelligence in Silicon Valley","sameAs":"https://summit.sfu.ca/item/39969","description":"PhD dissertation on the antidemocratic thought emergent in the intersection of Silicon Valley technolibertarianism and alt-right politics in the early 21st century.","author":{"@type":"Person","name":"Anthony Burton","url":"https://anthbrtn.com/"},"datePublished":"2025","publisher":{"@type":"Organization","name":"Simon Fraser University"},"keywords":["technofascism","critical theory","critical algorithm studies","media studies","alt-right","cyberlibertarianism"],"url":"https://anthbrtn.com/dissertation/","isPartOf":{"@type":"WebSite","name":"Anthony Burton","url":"https://anthbrtn.com/"}}
 </script>
 
 <script type="application/ld+json">

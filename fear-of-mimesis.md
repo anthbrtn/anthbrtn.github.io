@@ -2,7 +2,9 @@
 layout: default
 title: Fear of mimesis — Technofascism and intelligence in Silicon Valley
 description: "Fear of mimesis: Technofascism and intelligence in Silicon Valley — red pill epistemology, first principles thinking, autogenetic sovereignty, and the Intellectual Dark Web."
-permalink: /fear-of-mimesis
+permalink: /fear-of-mimesis/
+redirect_from:
+  - /fear-of-mimesis.html
 ---
 
 **Fear of mimesis: Technofascism and intelligence in Silicon Valley** is the PhD dissertation of Anthony Burton (Simon Fraser University, 2025; D. Phil., Communication, Faculty of Communication, Art and Technology; School of Communication). Full text and metadata: [summit.sfu.ca/item/39969](https://summit.sfu.ca/item/39969). Keywords: technofascism, critical theory, critical algorithm studies, media studies, alt-right, cyberlibertarianism.
@@ -42,7 +44,7 @@ BibTeX:
     }
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Fear of mimesis: Technofascism and intelligence in Silicon Valley","sameAs":"https://summit.sfu.ca/item/39969","description":"PhD dissertation on the antidemocratic thought emergent in the intersection of Silicon Valley technolibertarianism and alt-right politics in the early 21st century.","author":{"@type":"Person","name":"Anthony Burton","url":"https://anthbrtn.com/"},"datePublished":"2025","publisher":{"@type":"Organization","name":"Simon Fraser University"},"keywords":["technofascism","critical theory","critical algorithm studies","media studies","alt-right","cyberlibertarianism"],"url":"https://anthbrtn.com/fear-of-mimesis"}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Fear of mimesis: Technofascism and intelligence in Silicon Valley","sameAs":"https://summit.sfu.ca/item/39969","description":"PhD dissertation on the antidemocratic thought emergent in the intersection of Silicon Valley technolibertarianism and alt-right politics in the early 21st century.","author":{"@type":"Person","name":"Anthony Burton","url":"https://anthbrtn.com/"},"datePublished":"2025","publisher":{"@type":"Organization","name":"Simon Fraser University"},"keywords":["technofascism","critical theory","critical algorithm studies","media studies","alt-right","cyberlibertarianism"],"url":"https://anthbrtn.com/fear-of-mimesis/"}
 </script>
 
 <script type="application/ld+json">

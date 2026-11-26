@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 3. Experts, intellectuals, and a dark web of sovereigns — Fear of mimesis
 description: "Chapter 3. Experts, intellectuals, and a dark web of sovereigns. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-3
+permalink: /dissertation/chapter-3/
+redirect_from:
+  - /dissertation/chapter-3.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 3. Experts, intellectuals, and a dark web of sovereigns</h1>
 
@@ -121,4 +123,4 @@ permalink: /dissertation/chapter-3
 <li id="fn19"><p>A common prescription, especially after Trump's second election–see, for example, lectures about "What the mainstream media can learn from 'bro podcasters'" (Ward 2024).</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

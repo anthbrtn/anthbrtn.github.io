@@ -1,11 +1,13 @@
 ---
 layout: default
-title: Chapter 6. Excursus: Praxeological theory — Fear of mimesis
+title: "Chapter 6. Excursus: Praxeological theory — Fear of mimesis"
 description: "Chapter 6. Excursus: Praxeological theory. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-6
+permalink: /dissertation/chapter-6/
+redirect_from:
+  - /dissertation/chapter-6.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 6. Excursus: Praxeological theory</h1>
 
@@ -76,4 +78,4 @@ permalink: /dissertation/chapter-6
 
 
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

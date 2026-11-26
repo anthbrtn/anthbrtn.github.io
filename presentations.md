@@ -2,7 +2,9 @@
 layout: default
 title: Presentations
 description: "Talks, keynotes, and presentations by Anthony Burton on technofascism, platform studies, and algorithmic authenticity."
-permalink: presentations
+permalink: /presentations/
+redirect_from:
+  - /presentations.html
 ---
 
 ## 2026

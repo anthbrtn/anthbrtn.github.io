@@ -34,6 +34,7 @@ gem "logger"
 gem "csv"
 gem "base64"
 gem 'jekyll-seo-tag'
+gem 'jekyll-redirect-from'
 gem 'bigdecimal'
 gem 'io-wait'
 gem "sass-embedded"

@@ -2,10 +2,12 @@
 layout: default
 title: References — Fear of mimesis
 description: "References. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/references
+permalink: /dissertation/references/
+redirect_from:
+  - /dissertation/references.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">References</h1>
 
@@ -51,7 +53,7 @@ permalink: /dissertation/references
 <p>Burton, Anthony G. 2022. “Blackpill Science: Involuntary Celibacy, Rational Technique, and Economic Existence Under Neoliberalism.” <em>Canadian Journal of Communication</em> 47 (4): 676–701. <a href="https://doi.org/10.3138/cjc.2022-07-25">https://doi.org/10.3138/cjc.2022-07-25</a>.</p>
 <p>Cabanatuan, Michael. 2022. “Stanford Conference on ‘Cancel Culture’ to Feature Peter Thiel, Other Controversial Figures.” <em>San Francisco Chronicle</em>. <a href="https://www.sfchronicle.com/bayarea/article/Stanford-conference-on-cancel-culture-to-17553769.php">https://www.sfchronicle.com/bayarea/article/Stanford-conference-on-cancel-culture-to-17553769.php</a>.</p>
 <p>Caprino, Kathy. 2021. “How To Identify Your True Desires And Stop Imitating Everyone Else’s.” <em>Forbes</em>. <a href="https://www.forbes.com/sites/kathycaprino/2021/06/04/how-to-identify-your-true-desires-and-stop-imitating-everyone-elses/">https://www.forbes.com/sites/kathycaprino/2021/06/04/how-to-identify-your-true-desires-and-stop-imitating-everyone-elses/</a>.</p>
-<p>Carpenter, John. 1989. “They Live.” Action, {{Horror}}, {{Sci-Fi}}. Alive Films, Larry Franco Productions.</p>
+<p>Carpenter, John. 1989. “They Live.” Action, {% raw %}{{Horror}}, {{Sci-Fi}}{% endraw %}. Alive Films, Larry Franco Productions.</p>
 <p>Carpentier, Nico. 2016. “What Is a Decision? A Post-Structuralist Exploration of the Trinity of Decidedness, Undecidedness and Undecidability.” In <em>Politics, Civil Society and Participation: Media and Communications in a Transforming Environment</em>, edited by Leif Kramp, Nico Carpentier, Andreas Hepp, et al. The Researching and Teaching Communication Series. European Media and Communication Doctoral Summer School, Bremen. Edition lumière.</p>
 <p>Channel 4 News. 2018. “Jordan Peterson Debate on the Gender Pay Gap, Campus Protests and Postmodernism.”</p>
 <p>Chiavegatto, Silvana, Valina L. Dawson, Laura A. Mamounas, Vassilis E. Koliatsos, Ted M. Dawson, and Randy J. Nelson. 2001. “Brain Serotonin Dysfunction Accounts for Aggression in Male Mice Lacking Neuronal Nitric Oxide Synthase.” <em>Proceedings of the National Academy of Sciences</em> 98 (3): 1277–81. <a href="https://doi.org/10.1073/pnas.98.3.1277">https://doi.org/10.1073/pnas.98.3.1277</a>.</p>
@@ -165,7 +167,7 @@ permalink: /dissertation/references
 <p>Jones, Callum, Verity Trott, and Scott Wright. 2020. “Sluts and Soyboys: MGTOW and the Production of Misogynistic Online Harassment.” <em>New Media &amp; Society</em> 22 (10): 1903–21. <a href="https://doi.org/10.1177/1461444819887141">https://doi.org/10.1177/1461444819887141</a>.</p>
 <p>Joseph Watson, Paul. 2017. “Conservatism Is the NEW Counter-Culture.”</p>
 <p>Kafka, Peter. 2021. “How Will Trump Handle Life Without Twitter and Facebook? Ask Alex Jones.” <em>Vox</em>. <a href="https://www.vox.com/recode/22241390/trump-twitter-facebook-ban-deplatform-alex-jones-milo">https://www.vox.com/recode/22241390/trump-twitter-facebook-ban-deplatform-alex-jones-milo</a>.</p>
-<p>Katz, Yarden. 2017. “Manufacturing an Artificial Intelligence Revolution.” {{SSRN Scholarly Paper}}. Rochester, NY. <a href="https://doi.org/10.2139/ssrn.3078224">https://doi.org/10.2139/ssrn.3078224</a>.</p>
+<p>Katz, Yarden. 2017. “Manufacturing an Artificial Intelligence Revolution.” {% raw %}{{SSRN Scholarly Paper}}{% endraw %}. Rochester, NY. <a href="https://doi.org/10.2139/ssrn.3078224">https://doi.org/10.2139/ssrn.3078224</a>.</p>
 <p>———. 2022. “Intelligence Under Racial Capitalism: From Eugenics to Standardized Testing and Online Learning.” <em>Monthly Review</em>.</p>
 <p>Kavanagh, Thomas M. 1989. “Introduction.” In <em>The Limits of theory</em>. Stanford, Calif: Stanford University Press.</p>
 <p>Kenaan, Hagi. 2002. “Language, Philosophy and the Risk of Failure: Rereading the Debate Between Searle and Derrida.” <em>Continental Philosophy Review</em> 35 (2): 117–33. <a href="https://doi.org/10.1023/A:1016583115826">https://doi.org/10.1023/A:1016583115826</a>.</p>
@@ -335,4 +337,4 @@ permalink: /dissertation/references
 
 
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

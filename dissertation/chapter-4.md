@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 4. First principles, mimesis, and Silicon Valley ideology — Fear of mimesis
 description: "Chapter 4. First principles, mimesis, and Silicon Valley ideology. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-4
+permalink: /dissertation/chapter-4/
+redirect_from:
+  - /dissertation/chapter-4.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 4. First principles, mimesis, and Silicon Valley ideology</h1>
 
@@ -141,4 +143,4 @@ permalink: /dissertation/chapter-4
 <li id="fn23"><p>Contemporary alt-right ideologies are no stranger to attachments of sovereignty and escapism that soon turn to garden-variety authoritarian structures. QAnon cult leader Romana Didulo’s followers believe that she is the "Queen of Canada" and has declared her sovereignty outside of the country in which she resides. In summer 2023, she commandeered a campground in rural Nova Scotia, Canada before taking residence in an abandoned school in a small town in the province of Saskatchewan (Lamoureux 2023a, 2023b). Didulo's attachment to QAnon extends from the sovereign citizen movement, where a sovereign citizen group known as the Oath Enforcers attracted QAnon and Donald Trump supporters into the movement following the 2021 storming of the United States Capitol (Wilson 2021). Sovereign citizens reject the domain of government, claiming that they are not subject to any form of federal law without express consent. The movement, which expanded from origins in 1970s Christian eschatological anti-government groups (Balleck 2014, 111–12), was fuelled through internet discussion forums and content virality (Taplin and Holland 2023).</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

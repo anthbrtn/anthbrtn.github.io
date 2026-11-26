@@ -1,7 +1,9 @@
 ---
 layout: tag
 title: Tags
-permalink: tag
+permalink: /tag/
+redirect_from:
+  - /tag.html
 ---
 
 {% for tag in site.tags %}

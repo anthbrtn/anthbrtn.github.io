@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 7. Epilogue — Fear of mimesis
 description: "Chapter 7. Epilogue. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-7
+permalink: /dissertation/chapter-7/
+redirect_from:
+  - /dissertation/chapter-7.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 7. Epilogue</h1>
 
@@ -29,4 +31,4 @@ permalink: /dissertation/chapter-7
 <li id="fn32"><p>While the common ancestor traces to before the development of skeletal structures, Peterson did not explicate this in either the cited interview or <em>12 Rules for Life</em>. Serotonin also has a markedly different, almost opposite effect on invertebrates than vertebrates (Chiavegatto et al. 2001; Huber et al. 1997).</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>

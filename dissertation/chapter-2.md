@@ -2,10 +2,12 @@
 layout: default
 title: Chapter 2. Dr. Jordan Peterson and the autogenetic sovereign — Fear of mimesis
 description: "Chapter 2. Dr. Jordan Peterson and the autogenetic sovereign. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
-permalink: /dissertation/chapter-2
+permalink: /dissertation/chapter-2/
+redirect_from:
+  - /dissertation/chapter-2.html
 ---
 
-<p class="diss-nav"><a href="/dissertation">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>
 
 <h1 class="diss-chapter">Chapter 2. Dr. Jordan Peterson and the autogenetic sovereign</h1>
 
@@ -103,4 +105,4 @@ permalink: /dissertation/chapter-2
 <li id="fn17"><p>The term itself has a long history on the farther edges of conservative politics. As Mirrlees (2018) notes, “For almost three decades, everyone from paleo-conservatives to neo-Nazis has used the phrase ‘cultural Marxism’ as a shorthand for an anti-American bogeyman, a symbol for every liberal or left-leaning group the right defined itself against, and an epithet for progressive identities, values, ideas, and practices that reactionaries believe have made America worse than before”</p></li>
 </ol>
 
-<p class="diss-nav"><a href="/dissertation">Contents</a></p>
+<p class="diss-nav"><a href="/dissertation/">Contents</a></p>
