@@ -3,8 +3,6 @@ layout: default
 title: Publications
 description: "Refereed publications, books, edited volumes, reports, and reviews by Anthony Burton."
 permalink: /publications/
-redirect_from:
-  - /publications.html
 ---
 
 A current list is also on [Google Scholar](https://scholar.google.com/citations?user=FxoLSjYAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-6474-0313).

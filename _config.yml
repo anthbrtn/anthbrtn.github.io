@@ -66,6 +66,5 @@ defaults:
 # jekyll plugins - no need to change
 plugins:
     - jekyll-seo-tag
-    - jekyll-redirect-from
 
 disable_disk_cache: true

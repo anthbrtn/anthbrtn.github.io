@@ -3,8 +3,6 @@ layout: default
 title: Chapter 1. Introduction — Fear of mimesis
 description: "Chapter 1. Introduction. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
 permalink: /dissertation/chapter-1/
-redirect_from:
-  - /dissertation/chapter-1.html
 ---
 
 <p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>

@@ -3,8 +3,6 @@ layout: default
 title: About
 description: "Biography and research focus of Anthony Burton: technofascism, Silicon Valley ideology, platform temporalities, and algorithmic authenticity."
 permalink: /about/
-redirect_from:
-  - /about.html
 ---
 
 I am a lecturer in Critical Data & AI and a postdoctoral researcher in the Media Studies department at the University of Amsterdam. I finished my Ph.D. in Communication at Simon Fraser University, where I was a Mellon-SFU Data Fluencies Fellow at the Digital Democracies Institute.

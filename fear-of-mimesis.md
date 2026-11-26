@@ -3,8 +3,6 @@ layout: default
 title: Fear of mimesis — Technofascism and intelligence in Silicon Valley
 description: "Fear of mimesis: Technofascism and intelligence in Silicon Valley — red pill epistemology, first principles thinking, autogenetic sovereignty, and the Intellectual Dark Web."
 permalink: /fear-of-mimesis/
-redirect_from:
-  - /fear-of-mimesis.html
 ---
 
 **Fear of mimesis: Technofascism and intelligence in Silicon Valley** is the PhD dissertation of Anthony Burton (Simon Fraser University, 2025; D. Phil., Communication, Faculty of Communication, Art and Technology; School of Communication). Full text and metadata: [summit.sfu.ca/item/39969](https://summit.sfu.ca/item/39969). Keywords: technofascism, critical theory, critical algorithm studies, media studies, alt-right, cyberlibertarianism.

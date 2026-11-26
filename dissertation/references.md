@@ -3,8 +3,6 @@ layout: default
 title: References — Fear of mimesis
 description: "References. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
 permalink: /dissertation/references/
-redirect_from:
-  - /dissertation/references.html
 ---
 
 <p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>

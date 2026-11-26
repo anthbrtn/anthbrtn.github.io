@@ -3,8 +3,6 @@ layout: default
 title: Chapter 4. First principles, mimesis, and Silicon Valley ideology — Fear of mimesis
 description: "Chapter 4. First principles, mimesis, and Silicon Valley ideology. Anthony Burton, Fear of mimesis: Technofascism and intelligence in Silicon Valley (Simon Fraser University, 2025). Full text of the dissertation chapter."
 permalink: /dissertation/chapter-4/
-redirect_from:
-  - /dissertation/chapter-4.html
 ---
 
 <p class="diss-nav"><a href="/dissertation/">Contents</a> · <a href="https://summit.sfu.ca/item/39969" rel="noopener">Official record (SFU Summit)</a></p>

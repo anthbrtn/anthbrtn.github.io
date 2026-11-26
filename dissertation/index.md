@@ -3,8 +3,6 @@ layout: default
 title: Fear of mimesis — full dissertation text
 description: "Fear of mimesis: Technofascism and intelligence in Silicon Valley — the dissertation full text, per chapter."
 permalink: /dissertation/
-redirect_from:
-  - /dissertation.html
 ---
 
 **Fear of mimesis: Technofascism and intelligence in Silicon Valley**. School of Communication, Faculty of Communication, Art and Technology, Simon Fraser University, 2025. SFU Summit: [summit.sfu.ca/item/39969](https://summit.sfu.ca/item/39969).
