@@ -15,7 +15,7 @@ A current list is also on [Google Scholar](https://scholar.google.com/citations?
 
 Burton, Anthony Glyn, Wendy Hui Kyong Chun, Liliana Bounegru, Melody Devries, Amy Harris, hannah holtzclaw, Ioana Jucan, Alex Juhasz, D. W. Kamish, Ganaele Langlois, Jasmine Proctor, Christine Tomlinson, Roopa Vasudevan, and Esther Weltevrede. 2023. *Algorithmic Authenticity: An Overview*. Lüneburg: meson press. Open access: [meson.press/books/algorithmic-authenticity](https://meson.press/books/algorithmic-authenticity/).
 
-# Dissertations
+# Dissertation
 
 Burton, Anthony Glyn. 2025. *Fear of mimesis: Technofascism and intelligence in Silicon Valley*. PhD dissertation, Simon Fraser University. https://summit.sfu.ca/item/39969.
 
